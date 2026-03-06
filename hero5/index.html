@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhansri Motors | App Dashboard Concept</title>
+    <!-- Google Fonts: Poppins (Soft & Friendly) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app-theme bg-surface">
+
+    <!-- Top App Bar -->
+    <header class="top-app-bar" id="mainHeader">
+        <div class="app-container flex-between">
+            <div class="app-logo">
+                <div class="logo-box"><i class="fa-solid fa-motorcycle"></i></div>
+                <div>
+                    <h1>Dhansri</h1>
+                    <span>Hero Authorized</span>
+                </div>
+            </div>
+            <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+            <nav class="desktop-nav app-desktop-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#range">Catalog</a>
+            </nav>
+            <div class="app-user-actions">
+                <a href="#enquiry" class="btn-app-primary"><i class="fa-solid fa-comment-dots"></i> Let's Talk</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Side/Bottom Navigation (App Style) -->
+    <nav class="app-nav">
+        <a href="#home" class="nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#about" class="nav-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About</span>
+        </a>
+        <a href="#range" class="nav-item">
+            <i class="fa-solid fa-boxes-stacked"></i>
+            <span>Catalog</span>
+        </a>
+        <a href="#enquiry" class="nav-item">
+            <i class="fa-brands fa-telegram"></i>
+            <span>Enquire</span>
+        </a>
+    </nav>
+
+    <main class="app-main-content">
+
+        <!-- Welcome Banner (App Style) -->
+        <section id="home" class="app-section">
+            <div class="app-container">
+                <div class="greeting-card" data-aos="fade-up">
+                    <div class="greeting-text">
+                        <span class="badge-soft">Welcome to Sector 63</span>
+                        <h2>Find your perfect<br>Hero machine.</h2>
+                        <p>Browse our live catalog of authorized Hero MotoCorp motorcycles and scooters directly from
+                            our showroom floor.</p>
+                        <a href="#range" class="btn-app-secondary">Browse Catalog <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="greeting-image">
+                        <!-- Abstract illustration or high quality bike -->
+                        <img src="https://d2ki7eiqd260sq.cloudfront.net/xtreme-125rdacf0ca3-61c2-4a55-ba85-0ff8282ec814.png"
+                            alt="Featured Bike">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Overview Dashboard Cards -->
+        <section id="about" class="app-section">
+            <div class="app-container">
+                <div class="section-title-wrap">
+                    <h3>Showroom Overview</h3>
+                </div>
+                <div class="dashboard-cards">
+                    <div class="dash-card" data-aos="zoom-in" data-aos-delay="0">
+                        <div class="dash-icon bg-blue-light"><i class="fa-solid fa-medal text-blue"></i></div>
+                        <div class="dash-data">
+                            <h4>10+ Years</h4>
+                            <p>Authorized Dealer</p>
+                        </div>
+                    </div>
+                    <div class="dash-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="dash-icon bg-green-light"><i class="fa-solid fa-shield-halved text-green"></i></div>
+                        <div class="dash-data">
+                            <h4>100% Genuine</h4>
+                            <p>Hero Parts & Service</p>
+                        </div>
+                    </div>
+                    <div class="dash-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="dash-icon bg-orange-light"><i class="fa-solid fa-users text-orange"></i></div>
+                        <div class="dash-data">
+                            <h4>10k+ Riders</h4>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalog Grid -->
+        <section id="range" class="app-section">
+            <div class="app-container">
+                <div class="section-title-wrap flex-between">
+                    <h3>Vehicle Catalog</h3>
+                    <div class="app-filters">
+                        <select id="mobileFilter" class="mobile-only-filter">
+                            <option value="all">All Types</option>
+                            <option value="motorcycle">Motorcycles</option>
+                            <option value="scooter">Scooters</option>
+                        </select>
+                        <div class="desktop-filters">
+                            <button class="app-filter-btn active" data-filter="all">All</button>
+                            <button class="app-filter-btn" data-filter="motorcycle">Motorcycles</button>
+                            <button class="app-filter-btn" data-filter="scooter">Scooters</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="productGrid" class="app-masonry-grid"></div>
+            </div>
+        </section>
+
+        <!-- App-style Form Modal / Card -->
+        <section id="enquiry" class="app-section pb-large">
+            <div class="app-container">
+                <div class="enquiry-card-app" data-aos="fade-up">
+                    <div class="enquiry-header">
+                        <div class="icon-circle"><i class="fa-solid fa-headset"></i></div>
+                        <div>
+                            <h3>Request Callback</h3>
+                            <p>Our sales team will contact you shortly.</p>
+                        </div>
+                    </div>
+
+                    <form id="leadForm" class="app-form">
+                        <div class="input-floating">
+                            <input type="text" id="fname" placeholder=" " required>
+                            <label for="fname">Your Name</label>
+                        </div>
+                        <div class="input-floating">
+                            <input type="tel" id="fphone" placeholder=" " required>
+                            <label for="fphone">Phone Number</label>
+                        </div>
+                        <div class="input-floating select-style">
+                            <select id="modelSelect" required>
+                                <option value="" disabled selected>Which model?</option>
+                                <!-- Options injected -->
+                            </select>
+                            <i class="fa-solid fa-chevron-down dir-arrow"></i>
+                        </div>
+                        <button type="submit" class="btn-app-primary full-btn">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Mobile Side Drawer -->
+    <div id="drawerOverlay" class="drawer-overlay"></div>
+    <div id="sideDrawer" class="side-drawer">
+        <button class="close-drawer"><i class="fa-solid fa-xmark"></i></button>
+        <div class="drawer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#range">Catalog</a>
+            <a href="#enquiry">Contact</a>
+        </div>
+        <!-- Footer in Drawer -->
+        <div class="drawer-footer">
+            <p><strong>Dhansri Motors</strong><br>Sector 63, Noida</p>
+            <div class="drawer-socials">
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

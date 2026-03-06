@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhansri Motors | Minimalist Premium Concept</title>
+    <!-- Google Fonts: Inter (Clean Apple-esque font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="minimal-theme">
+
+    <!-- Floating Pill Header -->
+    <header class="header-pill" id="mainHeader">
+        <div class="header-pill-content">
+            <div class="logo">
+                <i class="fa-solid fa-motorcycle logo-icon"></i>
+                <h1 class="logo-text">Dhansri Motors</h1>
+            </div>
+
+            <nav class="desktop-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#range">Fleet</a>
+                <a href="#enquiry">Services</a>
+            </nav>
+
+            <a href="#enquiry" class="btn-minimal">Enquire</a>
+            <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section (Minimal Space) -->
+        <section id="home" class="hero-minimal">
+            <div class="container hero-split">
+                <div class="hero-text" data-aos="fade-up">
+                    <span class="micro-text">Authorized Hero MotoCorp Dealer</span>
+                    <h2>Intelligent <br>Mobility.</h2>
+                    <p>Experience the latest generation of motorcycles and scooters engineered for performance,
+                        efficiency, and elegant simplicity.</p>
+                    <div class="hero-actions">
+                        <a href="#range" class="btn-minimal-dark">View Fleet</a>
+                        <a href="#about" class="btn-text">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-up" data-aos-delay="200">
+                    <div class="slides-container">
+                        <div class="slide active">
+                            <!-- Using a clean scooter image for the minimalist vibe -->
+                            <img src="https://d2ki7eiqd260sq.cloudfront.net/xoom_12524ee6a46-5931-4003-97cc-bbd3b6c07a62.png"
+                                alt="XOOM 125">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Typography focused) -->
+        <section id="about" class="section bg-white">
+            <div class="container">
+                <div class="about-minimal-grid">
+                    <div class="huge-text" data-aos="fade-right">
+                        10+
+                        <span>Years of Excellence</span>
+                    </div>
+                    <div class="about-content" data-aos="fade-left">
+                        <h3 class="section-title">Refined Service in Sector 63.</h3>
+                        <p class="lead">At Dhansri Motors, we believe purchasing a vehicle should be as seamless as
+                            riding one. We strip away the complexity to offer you straightforward, premium service.</p>
+                        <ul class="clean-list">
+                            <li><i class="fa-solid fa-check"></i> Genuine parts and accessories</li>
+                            <li><i class="fa-solid fa-check"></i> Certified precision mechanics</li>
+                            <li><i class="fa-solid fa-check"></i> Effortless finance options</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fleet Grid -->
+        <section id="range" class="section bg-light">
+            <div class="container">
+                <div class="section-header center" data-aos="fade-up">
+                    <h2 class="section-title">The Fleet.</h2>
+                    <p class="subtitle">Designed for every journey.</p>
+                </div>
+
+                <div class="filter-controls minimal-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="motorcycle">Motorcycles</button>
+                    <button class="filter-btn" data-filter="scooter">Scooters</button>
+                </div>
+
+                <!-- Injected via script.js -->
+                <div id="productGrid" class="product-grid-minimal"></div>
+            </div>
+        </section>
+
+        <!-- Seamless Enquiry Form -->
+        <section id="enquiry" class="section bg-white">
+            <div class="container container-narrow">
+                <div class="enquiry-minimal" data-aos="zoom-in">
+                    <h2 class="section-title center">Start your journey.</h2>
+                    <p class="subtitle center">Leave your details and our mobility experts will reach out to you
+                        seamlessly.</p>
+
+                    <form id="leadForm" class="clean-form">
+                        <div class="form-row">
+                            <div class="form-group box-input">
+                                <input type="text" placeholder="Full Name" required>
+                            </div>
+                            <div class="form-group box-input">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-group box-input select-wrapper">
+                            <select id="modelSelect" required>
+                                <option value="" disabled selected>Select Model of Interest</option>
+                                <!-- Options injected -->
+                            </select>
+                            <i class="fa-solid fa-chevron-down custom-arrow"></i>
+                        </div>
+                        <button type="submit" class="btn-minimal-dark full-width">Request Callback</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="minimal-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo">
+                    <i class="fa-solid fa-motorcycle"></i> Dhansri
+                </div>
+                <div class="f-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="f-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Dhansri Motors. Hero MotoCorp Authorized.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Drawer -->
+    <div id="sideDrawer" class="side-drawer-minimal">
+        <button class="close-drawer"><i class="fa-solid fa-xmark"></i></button>
+        <nav class="drawer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#range">Fleet</a>
+            <a href="#services">Services</a>
+            <a href="#enquiry" class="mobile-highlight">Enquire Now</a>
+        </nav>
+    </div>
+    <div id="drawerOverlay" class="drawer-overlay"></div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

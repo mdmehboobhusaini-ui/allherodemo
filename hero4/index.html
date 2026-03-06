@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhansri Motors | Racing Sport Concept</title>
+    <!-- Google Fonts: Montserrat (Heavy & Italicized for racing feel) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="racing-theme">
+
+    <div class="track-lines"></div>
+
+    <header class="racing-header" id="mainHeader">
+        <div class="h-container">
+            <div class="logo">
+                <i class="fa-solid fa-flag-checkered logo-icon"></i>
+                <h1 class="logo-text">DHANSRI <span class="text-red">RACING</span></h1>
+            </div>
+
+            <nav class="desktop-nav">
+                <a href="#home">GRID</a>
+                <a href="#about">TEAM</a>
+                <a href="#range">MACHINES</a>
+                <a href="#enquiry" class="btn-race">PIT STOP</a>
+            </nav>
+            <button class="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section (Skewed layouts) -->
+        <section id="home" class="hero-race">
+            <div class="hero-skew-bg"></div>
+            <div class="r-container">
+                <div class="hero-content">
+                    <div class="kinetic-text" data-aos="fade-right">
+                        <h1>UNLEASH<br><span class="text-red">THE LINE</span></h1>
+                    </div>
+                    <div class="hero-bike" data-aos="slide-left" data-aos-duration="1200">
+                        <img src="https://d2ki7eiqd260sq.cloudfront.net/xtreme_160r_4vb8dde960-3dcd-4fc5-9fcf-f0f0fbe64381.png"
+                            alt="Karizma XMR">
+                    </div>
+                </div>
+            </div>
+            <div class="speed-tape">
+                <marquee scrollamount="15">XTREME 125R /// KARIZMA XMR /// XPULSE 200 4V /// XTREME 160R 4V /// XTREME
+                    125R /// KARIZMA XMR /// XPULSE 200 4V /// XTREME 160R 4V ///</marquee>
+            </div>
+        </section>
+
+        <!-- About Section (Bold Blocks) -->
+        <section id="about" class="section race-about">
+            <div class="r-container">
+                <div class="about-grid">
+                    <div class="about-visual" data-aos="fade-up">
+                        <div class="red-block-bg"></div>
+                        <img src="https://d2ki7eiqd260sq.cloudfront.net/xtreme_160rc74da772-4248-4106-9bc3-4078dfe1ef4c.png"
+                            alt="Racing Team">
+                    </div>
+                    <div class="about-text" data-aos="fade-left">
+                        <span class="race-badge">01 // TEAM DHANSRI</span>
+                        <h2>BUILT FOR <br>SPEED.</h2>
+                        <p>We don't just sell motorcycles. We engineer adrenaline. As Noida's premium Hero dealership,
+                            we specialize in high-performance machines built to conquer the asphalt.</p>
+                        <div class="race-stats">
+                            <div>
+                                <h3>10+</h3><span>YEARS ON TRACK</span>
+                            </div>
+                            <div>
+                                <h3>∞</h3><span>THRILLS DELIVERED</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fleet Grid -->
+        <section id="range" class="section bg-dark">
+            <div class="r-container">
+                <div class="section-header-race" data-aos="fade-right">
+                    <span class="race-badge center">02 // THE MACHINES</span>
+                    <h2>CHOOSE YOUR WEAPON</h2>
+                </div>
+
+                <div class="filter-controls race-filters">
+                    <button class="filter-btn active" data-filter="all">THE WARMUP [ALL]</button>
+                    <button class="filter-btn" data-filter="motorcycle">STREET BIKES [MOTO]</button>
+                    <button class="filter-btn" data-filter="scooter">URBAN DASH [SCOOTS]</button>
+                </div>
+
+                <!-- Injected via script.js -->
+                <div id="productGrid" class="product-grid-race"></div>
+            </div>
+        </section>
+
+        <!-- Enquiry Form -->
+        <section id="enquiry" class="section race-enquiry">
+            <div class="r-container">
+                <div class="contact-card" data-aos="zoom-in">
+                    <div class="contact-info">
+                        <h2>PREPARE<br>FOR LAUNCH.</h2>
+                        <ul class="race-info">
+                            <li><i class="fa-solid fa-flag"></i> Sector 63, Noida (Start Line)</li>
+                            <li><i class="fa-solid fa-phone"></i> +91 98765 43210 (Pit Crew)</li>
+                        </ul>
+                    </div>
+                    <div class="contact-form">
+                        <form id="leadForm">
+                            <div class="input-skew"><input type="text" placeholder="DRIVER NAME" required></div>
+                            <div class="input-skew"><input type="tel" placeholder="COMM LINK (PHONE)" required></div>
+                            <div class="input-skew">
+                                <select id="modelSelect" required>
+                                    <option value="" disabled selected>SELECT MACHINE</option>
+                                    <!-- Options injected -->
+                                </select>
+                            </div>
+                            <button type="submit" class="btn-race full">FIRE ENGINE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Side Drawer (Mobile) -->
+    <div id="sideDrawer" class="side-drawer-race">
+        <button class="close-drawer"><i class="fa-solid fa-xmark"></i></button>
+        <nav class="drawer-links">
+            <a href="#home">GRID</a>
+            <a href="#about">TEAM</a>
+            <a href="#range">MACHINES</a>
+            <a href="#enquiry" class="text-red">PIT STOP</a>
+        </nav>
+    </div>
+    <div id="drawerOverlay" class="drawer-overlay"></div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

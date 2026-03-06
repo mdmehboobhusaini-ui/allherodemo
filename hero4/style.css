@@ -1,0 +1,664 @@
+/* ==================================
+   Base & Resets - Hero4 (Racing)
+   ================================== */
+:root {
+    --race-red: #E21836;
+    --race-black: #0c0c0c;
+    --race-dark: #161616;
+    --race-white: #ffffff;
+    --race-gray: #d0d0d0;
+    --skew-deg: -8deg;
+    --transition: 0.3s ease-in-out;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.racing-theme {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--race-white);
+    color: var(--race-black);
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+.r-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.bg-dark {
+    background-color: var(--race-dark);
+    color: var(--race-white);
+}
+
+.text-red {
+    color: var(--race-red);
+}
+
+/* Track Details */
+.track-lines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: repeating-linear-gradient(90deg, transparent, transparent 100px, rgba(0, 0, 0, 0.03) 100px, rgba(0, 0, 0, 0.03) 200px);
+    z-index: -10;
+    pointer-events: none;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+    text-transform: uppercase;
+    font-style: italic;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.race-badge {
+    display: inline-block;
+    background: var(--race-red);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 6px 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transform: skewX(var(--skew-deg));
+    margin-bottom: 20px;
+}
+
+/* ==================================
+   Header (Racing)
+   ================================== */
+.racing-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--race-black);
+    transition: var(--transition);
+    border-bottom: 3px solid var(--race-red);
+}
+
+.racing-header.scrolled {
+    background: rgba(0, 0, 0, 0.95);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.racing-header .logo-text,
+.racing-header .desktop-nav a {
+    color: white;
+}
+
+.h-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: var(--race-red);
+}
+
+.logo-text {
+    font-size: 1.6rem;
+    transition: var(--transition);
+}
+
+.desktop-nav {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.desktop-nav a {
+    font-weight: 800;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+    transition: var(--transition);
+    text-decoration: none;
+    position: relative;
+    font-style: italic;
+}
+
+.desktop-nav a:not(.btn-race):hover,
+.desktop-nav a.active {
+    color: var(--race-red);
+    transform: skewX(var(--skew-deg));
+}
+
+/* Buttons */
+.btn-race {
+    background: var(--race-red);
+    color: white !important;
+    border: none;
+    padding: 12px 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+    font-size: 1rem;
+    cursor: pointer;
+    transform: skewX(var(--skew-deg));
+    transition: var(--transition);
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-race:hover {
+    background: var(--race-black);
+    color: white !important;
+}
+
+.btn-race.full {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 20px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--race-red);
+}
+
+
+/* ==================================
+   Hero Section
+   ================================== */
+.hero-race {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-skew-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100%;
+    background: var(--race-black);
+    transform: skewX(-20deg) translateX(200px);
+    z-index: -1;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    margin-top: 50px;
+}
+
+.kinetic-text h1 {
+    font-size: 7rem;
+    letter-spacing: -3px;
+    color: var(--race-black);
+    margin: 0;
+    text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+}
+
+.hero-bike img {
+    max-width: 120%;
+    transform: scale(1.1) translateX(-50px);
+    filter: drop-shadow(20px 20px 30px rgba(0, 0, 0, 0.6));
+}
+
+.speed-tape {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    width: 100%;
+    background: var(--race-red);
+    padding: 15px 0;
+    transform: rotate(-2deg) scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    z-index: 5;
+}
+
+.speed-tape marquee {
+    color: white;
+    font-weight: 900;
+    font-size: 1.5rem;
+    letter-spacing: 5px;
+    font-style: italic;
+}
+
+
+/* ==================================
+   About / Team
+   ================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about-visual {
+    position: relative;
+}
+
+.red-block-bg {
+    position: absolute;
+    inset: -20px;
+    background: var(--race-red);
+    transform: skewX(var(--skew-deg));
+    z-index: -1;
+}
+
+.about-visual img {
+    width: 100%;
+    transform: skewX(var(--skew-deg));
+    filter: grayscale(100%) contrast(1.2);
+}
+
+.about-text h2 {
+    font-size: 4rem;
+    letter-spacing: -2px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+    color: #444;
+}
+
+.race-stats {
+    display: flex;
+    gap: 40px;
+    border-top: 3px solid var(--race-black);
+    padding-top: 30px;
+}
+
+.race-stats h3 {
+    font-size: 3rem;
+    color: var(--race-red);
+    margin-bottom: 5px;
+}
+
+.race-stats span {
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* ==================================
+   Fleet Grid
+   ================================== */
+.section-header-race {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header-race h2 {
+    font-size: 4rem;
+}
+
+.race-filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.race-filters .filter-btn {
+    background: transparent;
+    color: var(--race-gray);
+    border: 2px solid #333;
+    padding: 10px 25px;
+    font-family: 'Montserrat';
+    font-weight: 800;
+    font-style: italic;
+    cursor: pointer;
+    transform: skewX(var(--skew-deg));
+    transition: 0.3s;
+}
+
+.race-filters .filter-btn:hover,
+.race-filters .filter-btn.active {
+    background: var(--race-red);
+    border-color: var(--race-red);
+    color: white;
+}
+
+.product-grid-race {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.p-card-race {
+    background: var(--race-black);
+    border-bottom: 5px solid var(--race-red);
+    transition: 0.3s;
+    overflow: hidden;
+    position: relative;
+}
+
+.p-card-race:hover {
+    transform: translateY(-10px) skewX(-2deg);
+    box-shadow: 10px 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.p-race-img {
+    height: 260px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(#222, #000);
+}
+
+.p-race-img img {
+    transition: 0.5s;
+    filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.9));
+}
+
+.p-card-race:hover .p-race-img img {
+    transform: scale(1.1) translateX(10px);
+}
+
+.p-badge-race {
+    position: absolute;
+    top: 15px;
+    left: -10px;
+    background: white;
+    color: black;
+    font-weight: 900;
+    padding: 5px 20px;
+    font-style: italic;
+    transform: skewX(-15deg);
+    font-size: 0.8rem;
+    z-index: 2;
+    border-left: 5px solid var(--race-red);
+}
+
+.p-race-data {
+    padding: 30px;
+}
+
+.p-race-data h3 {
+    font-size: 1.6rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.p-specs-race {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #888;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.p-specs-race span i {
+    color: var(--race-red);
+    margin-right: 5px;
+}
+
+
+/* ==================================
+   Enquiry Form (Pit Stop)
+   ================================== */
+.race-enquiry {
+    background: url('https://images.unsplash.com/photo-1558980394-0a2001639d37?ixlib=rb-4.0.3&w=1920&q=80') center/cover;
+    position: relative;
+}
+
+.race-enquiry::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.contact-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--race-black);
+    position: relative;
+    z-index: 2;
+    border: 1px solid #333;
+}
+
+.contact-info {
+    padding: 60px;
+    border-right: 1px solid #333;
+}
+
+.contact-info h2 {
+    color: white;
+    font-size: 3.5rem;
+    margin-bottom: 30px;
+}
+
+.race-info {
+    color: #aaa;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.race-info li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.race-info i {
+    color: var(--race-red);
+    margin-right: 15px;
+}
+
+.contact-form {
+    padding: 60px;
+    background: #080808;
+}
+
+.input-skew {
+    margin-bottom: 25px;
+    transform: skewX(var(--skew-deg));
+}
+
+.input-skew input,
+.input-skew select {
+    width: 100%;
+    padding: 20px;
+    background: #111;
+    border: 2px solid #333;
+    color: white;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-style: italic;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-skew input:focus,
+.input-skew select:focus {
+    border-color: var(--race-red);
+}
+
+/* ==================================
+   Media Queries
+   ================================== */
+@media (max-width: 1024px) {
+
+    .hero-content,
+    .about-grid,
+    .contact-card {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-skew-bg {
+        width: 100%;
+        transform: none;
+    }
+
+    .kinetic-text h1 {
+        color: white;
+    }
+
+    .hero-bike img {
+        max-width: 100%;
+        transform: none;
+        filter: none;
+    }
+
+    .about-visual img {
+        transform: none;
+    }
+
+    .red-block-bg {
+        transform: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .kinetic-text h1 {
+        font-size: 4rem;
+    }
+
+    .section-header-race h2 {
+        font-size: 2.5rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 30px;
+    }
+
+    .contact-info h2 {
+        font-size: 2.5rem;
+    }
+
+    .racing-header {
+        background: rgba(0, 0, 0, 0.9);
+    }
+
+    .logo-text {
+        color: white;
+    }
+}
+
+/* Hidden Class setup for JS Filter */
+.p-card-race.hidden {
+    display: none;
+}
+
+/* Side Drawer (Mobile) */
+.side-drawer-race {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    max-width: 320px;
+    height: 100vh;
+    background: var(--race-black);
+    z-index: 2000;
+    transition: 0.4s;
+    padding: 40px;
+    border-left: 5px solid var(--race-red);
+    display: flex;
+    flex-direction: column;
+}
+
+.side-drawer-race.open {
+    right: 0;
+}
+
+.close-drawer {
+    align-self: flex-end;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+}
+
+.drawer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 50px;
+    font-size: 2rem;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.drawer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.drawer-links a:hover {
+    color: var(--race-red);
+    transform: skewX(-5deg);
+    transition: 0.2s;
+}
+
+.drawer-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1500;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.drawer-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
